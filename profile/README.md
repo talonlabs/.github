@@ -24,7 +24,7 @@ We build open-source tools that put explicit verification between an agent's dec
 Both projects are available from source and published on npm.
 
 - **RIFT:** [`@talonlabs/rift@0.1.0`](https://www.npmjs.com/package/@talonlabs/rift); try it with `npx --yes @talonlabs/rift@0.1.0 demo /tmp/rift-demo`.
-- **Voice-to-Browser Middleware:** [`@talonlabs/sdk@0.1.0`](https://www.npmjs.com/package/@talonlabs/sdk) and its nine companion packages; install with `npm install @talonlabs/sdk@0.1.0`.
+- **Voice-to-Browser Middleware:** [`@talonlabs/sdk@0.1.1`](https://www.npmjs.com/package/@talonlabs/sdk) and its nine companion packages; install with `npm install @talonlabs/sdk@0.1.1`.
 
 ## Contact
 
