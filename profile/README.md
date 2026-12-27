@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/talonlabs/.github/main/assets/talonlabs-logo.png" width="72" height="72" alt="Talon Labs" />
+
 <h1>Talon Labs</h1>
 
 <p><b>Deterministic, evidence-first browser automation and agent infrastructure.</b></p>
