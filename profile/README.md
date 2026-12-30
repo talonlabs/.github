@@ -22,12 +22,14 @@ Open-source deterministic QA tools, boundary test data, and safe agent verificat
 | --- | --- | --- |
 | [**RIFT**](https://github.com/talonlabs/rift) | Turns AI-explored test paths into human-confirmed, gate-verified E2E plans. Regression runs with zero LLM calls. | `npx --yes @talonlabs/rift@0.2.1 demo /tmp/rift-demo` |
 | [**bvakit**](https://github.com/talonlabs/bvakit) | Deterministic boundary-value &amp; synthetic test-data factory covering 13 China domestic and global QA domains, with CLI, offline Web PWA, and Chrome/Edge extension. | `npx --yes bvakit@0.1.0 gen id-card --seed 42` · [Live Web PWA](https://talonlabs.github.io/bvakit/) |
+| [**TraceProof**](https://github.com/talonlabs/traceproof) | Deterministic 4-layer QA SOP and CI verification framework for AI agents and MCP servers: offline replay with `llmCalls: 0`, contract probes, injection and chaos checks, and Fail-Closed Proof Receipts. | `npx --yes @talonlabs/traceproof@0.2.0 --help` |
 | [**Voice-to-Browser Middleware**](https://github.com/talonlabs/vtb-middleware) | Turns streaming English and Chinese voice commands into confidence-gated actions for Playwright, CDP, and Agent Browser. | `npm install @talonlabs/sdk@0.2.0` |
 
 ## Packages on npm
 
 - **RIFT:** [`@talonlabs/rift@0.2.1`](https://www.npmjs.com/package/@talonlabs/rift)
 - **bvakit:** [`@talonlabs/bvakit@0.1.0`](https://www.npmjs.com/package/@talonlabs/bvakit), [`@talonlabs/bvakit-core@0.1.0`](https://www.npmjs.com/package/@talonlabs/bvakit-core), and [`bvakit@0.1.0`](https://www.npmjs.com/package/bvakit)
+- **TraceProof:** [`@talonlabs/traceproof@0.2.0`](https://www.npmjs.com/package/@talonlabs/traceproof)
 - **Voice-to-Browser Middleware:** [`@talonlabs/sdk@0.2.0`](https://www.npmjs.com/package/@talonlabs/sdk) and its ten companion `@talonlabs/*` packages
 
 ## Brand &amp; Trademark Notice
