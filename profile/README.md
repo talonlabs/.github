@@ -21,7 +21,7 @@ Open-source deterministic QA tools, boundary test data, and safe agent verificat
 | Project | What it does | Install / Try |
 | --- | --- | --- |
 | [**RIFT**](https://github.com/talonlabs/rift) | Turns AI-explored test paths into human-confirmed, gate-verified E2E plans. Regression runs with zero LLM calls. | `npx --yes @talonlabs/rift@0.2.1 demo /tmp/rift-demo` |
-| [**bvakit**](https://github.com/talonlabs/bvakit) | Deterministic boundary-value &amp; synthetic test-data factory covering 13 China domestic and global QA domains, with CLI, offline Web PWA, and Chrome/Edge extension. | `npx --yes bvakit@0.1.0 gen id-card --seed 42` · [Live Web PWA](https://talonlabs.github.io/bvakit/) |
+| [**bvakit**](https://github.com/talonlabs/bvakit) | Deterministic boundary-value &amp; synthetic test-data factory covering 13 China domestic and global QA domains, with CLI, offline Web PWA, and Chrome/Edge extension. | `npx --yes bvakit@0.1.0 idcard --seed 42 --format json` · [Live Web PWA](https://talonlabs.github.io/bvakit/) |
 | [**TraceProof**](https://github.com/talonlabs/traceproof) | Deterministic 4-layer QA SOP and CI verification framework for AI agents and MCP servers: offline replay with `llmCalls: 0`, contract probes, injection and chaos checks, and Fail-Closed Proof Receipts. | `npx --yes @talonlabs/traceproof@0.2.0 --help` |
 | [**Voice-to-Browser Middleware**](https://github.com/talonlabs/vtb-middleware) | Turns streaming English and Chinese voice commands into confidence-gated actions for Playwright, CDP, and Agent Browser. | `npm install @talonlabs/sdk@0.2.0` |
 
@@ -39,3 +39,13 @@ All source code and documentation in public Talon Labs repositories are licensed
 ## Contact
 
 Talon Labs Contributors: [maintainers@talonlabs.dev](mailto:maintainers@talonlabs.dev)
+
+---
+
+## Part of Talon Labs
+
+Deterministic QA & Verification Infrastructure for Software and AI Agents.
+
+[RIFT](https://github.com/talonlabs/rift) | [VTB](https://github.com/talonlabs/vtb-middleware) | [bvakit](https://github.com/talonlabs/bvakit) | [TraceProof](https://github.com/talonlabs/traceproof)
+
+[All Talon Labs projects](https://github.com/talonlabs) | [X](https://x.com/TalonLabsx) | [Juejin](https://juejin.cn/user/3198905484062489)
